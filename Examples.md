@@ -39,7 +39,7 @@ $staticMap->addStyles(
         Element::name('geometry')->color('blue')
     ),
     Feature::name('landscape')->elements(
-        Element::name('geometry')->color('red')
+        Element::name('labels')->color('red')
     )
 );
 ```
