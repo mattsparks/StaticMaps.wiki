@@ -36,8 +36,10 @@ $staticMap->addMarkers(
 ```php
 $staticMap->addStyles(
     Feature::name('road')->elements(
-        Element::name('geometry')->color('blue'),
-        Element::name('landscape')->color('red')
+        Element::name('geometry')->color('blue')
+    ),
+    Feature::name('landscape')->elements(
+        Element::name('geometry')->color('red')
     )
 );
 ```
