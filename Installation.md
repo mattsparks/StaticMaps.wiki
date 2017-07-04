@@ -14,8 +14,10 @@ use SparksCoding\StaticMaps\Components\Map;
 
 // Add your api key
 $staticMap = StaticMap::key('your_api_key');
+
 // Set the builder
 $staticMap->setBuilder('\SparksCoding\StaticMaps\Builders\GoogleStaticMapBuilder');
+
 // Add the map
 $staticMap->setMap(
     Map::create()->center('Lexington, KY')->zoom(13)
