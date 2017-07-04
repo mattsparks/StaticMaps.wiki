@@ -33,7 +33,7 @@ $staticMap->addMarkers(
 ```
 ## Add Styles
 
-```
+```php
 $staticMap->addStyles(
     Feature::name('road')->elements(
         Element::name('geometry')->color('blue'),
@@ -44,7 +44,7 @@ $staticMap->addStyles(
 
 ## Add Path
 
-```
+```php
 $staticMap->addPath(
   Path::points([
       'Empire State Building',
