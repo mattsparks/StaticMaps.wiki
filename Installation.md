@@ -24,4 +24,4 @@ $staticMap->setMap(
 );
 ```
 
-Additional examples can be found on the examples page.
+Additional examples can be found on the [Examples](https://github.com/mattsparks/StaticMaps/wiki/Examples) page.
