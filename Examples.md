@@ -1,4 +1,4 @@
-For installation instructions, see the Installation page.
+For installation instructions, see the [Installation](https://github.com/mattsparks/StaticMaps/wiki/Installation) page.
 
 ## Basic Example
 
